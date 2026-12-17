@@ -1,9 +1,8 @@
 # Проверка E9–E11
 
-Полная проверка на Windows с Java 21 и Docker Desktop выполняется из CMD.
+Полная проверка на Windows с Java 21 и Docker Desktop выполняется из CMD в корне проекта.
 
 ```bat
-cd /d C:\vyz\incheneria\account-service
 scripts\dev-down.cmd
 mvnw.cmd clean verify
 scripts\dev-up.cmd

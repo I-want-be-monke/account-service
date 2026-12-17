@@ -1,6 +1,6 @@
 # Резервное копирование и проверка восстановления
 
-Для защиты копируйте небольшую базу `account_service_defense`. В отдельном окне CMD задайте `ACCOUNT_OPS_COMPOSE_PROJECT=account-service-defense`, `ACCOUNT_OPS_ENV_FILE=.local\defense.env` и `ACCOUNT_BACKUP_ROOT=%CD%\.local\defense-backups`, затем выполните `scripts\backup.cmd`. Восстановление выбранного архива выполняется существующей командой `scripts\restore-test.cmd` на отдельном HTTPS-порту 18443. [Полные команды и сверка](demo.md)
+Для демонстрации копируйте небольшую базу `account_service_defense`. В отдельном окне CMD задайте `ACCOUNT_OPS_COMPOSE_PROJECT=account-service-defense`, `ACCOUNT_OPS_ENV_FILE=.local\defense.env` и `ACCOUNT_BACKUP_ROOT=%CD%\.local\defense-backups`, затем выполните `scripts\backup.cmd`. Восстановление выбранного архива выполняется существующей командой `scripts\restore-test.cmd` на отдельном HTTPS-порту 18443. [Полные команды и сверка](demo.md)
 
 ## Ручная копия
 
